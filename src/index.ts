@@ -7,7 +7,7 @@ const parallelValue = process.env.PARALLEL || '1';
 const retryValue = process.env.RETRY || '0';
 
 //Define a common command string for running cucumber tests
-const common = `./src/features/*.feature \
+const common = `./src/Features/*.feature \
   --require-module ts-node/register \
   --require ./src/step-definitions/**/**/*.ts \
   --require ./src/utils/cucumber-timeout.ts \
